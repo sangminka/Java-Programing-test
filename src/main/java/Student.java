@@ -24,7 +24,9 @@ public class Student {
             sum += this.score[i];
         }
 
-        return sum / this.score.length;
+        double avg = (double) sum / this.score.length;
+
+        return Math.round(avg * 10) / 10.0;
     }
 
     public String getGrade() {
